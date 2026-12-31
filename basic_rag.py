@@ -1,4 +1,4 @@
-
+#basic_rag.py
 import chromadb
 from langchain_ollama import ChatOllama
 from sentence_transformers import SentenceTransformer
