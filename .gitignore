@@ -1,0 +1,12 @@
+# Python virtual environment
+chroma_env/
+
+#chroma db local database
+chroma_db/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
